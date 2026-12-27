@@ -1,58 +1,58 @@
 {
-  "updated_utc": "2026-12-27 01:03:13 UTC",
+  "updated_utc": "2026-12-27 07:03:13 UTC",
   "regions": [
     {
       "id": "NYISO",
       "name": "NYISO (New York)",
-      "load": "18,122 MW",
+      "load": "14,775 MW",
       "peak": "Live Feed",
       "lmp": "Live NYISO",
       "status": "Normal",
       "watch": false,
       "actual": [
-        18208,
-        18180,
-        18159,
-        18254,
-        18122,
+        14953,
+        14855,
+        14852,
+        14845,
+        14775,
         null,
         null
       ],
       "forecast": [
-        18390,
-        18361,
-        18340,
-        18436,
-        18303,
-        18522,
-        18822
+        15102,
+        15003,
+        15000,
+        14993,
+        14922,
+        15175,
+        15475
       ]
     },
     {
       "id": "ISONE",
       "name": "ISO-NE (New England)",
-      "load": "14,420 MW",
+      "load": "11,117 MW",
       "peak": "Live Feed",
       "lmp": "Live ISO-NE",
       "status": "Normal",
       "watch": false,
       "actual": [
-        14513,
-        14499,
-        14475,
-        14444,
-        14420,
+        11156,
+        11155,
+        11115,
+        11126,
+        11117,
         null,
         null
       ],
       "forecast": [
-        14658,
-        14643,
-        14619,
-        14588,
-        14564,
-        14770,
-        15020
+        11267,
+        11266,
+        11226,
+        11237,
+        11228,
+        11467,
+        11717
       ]
     },
     {
@@ -85,28 +85,28 @@
     {
       "id": "HQ",
       "name": "Hydro-Qu\u00e9bec (TE)",
-      "load": "23,640 MW",
-      "peak": "26,100 MW",
+      "load": "22,500 MW",
+      "peak": "Open Data JSON",
       "lmp": "Non-Market",
-      "status": "Feed Delayed",
-      "watch": true,
+      "status": "Normal",
+      "watch": false,
       "actual": [
-        20500,
-        20100,
+        21000,
         21400,
-        22800,
-        23640,
+        21900,
+        22200,
+        22500,
         null,
         null
       ],
       "forecast": [
-        20400,
-        20000,
-        21300,
-        22600,
-        23500,
-        25100,
-        26100
+        21210,
+        21614,
+        22119,
+        22422,
+        22725,
+        22500,
+        22500
       ]
     },
     {
