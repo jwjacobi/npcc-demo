@@ -1,58 +1,58 @@
 {
-  "updated_utc": "2026-12-30 15:29:24 UTC",
+  "updated_utc": "2026-12-30 21:36:33 UTC",
   "regions": [
     {
       "id": "NYISO",
       "name": "NYISO (New York)",
-      "load": "16,918 MW",
+      "load": "18,746 MW",
       "peak": "Live Feed",
       "lmp": "Live NYISO",
       "status": "Normal",
       "watch": false,
       "actual": [
-        17247,
-        17090,
-        17051,
-        16969,
-        16918,
+        18264,
+        18226,
+        18371,
+        18595,
+        18746,
         null,
         null
       ],
       "forecast": [
-        17419,
-        17260,
-        17221,
-        17138,
-        17087,
-        17318,
-        17618
+        18446,
+        18408,
+        18554,
+        18780,
+        18933,
+        19146,
+        19446
       ]
     },
     {
       "id": "ISONE",
       "name": "ISO-NE (New England)",
-      "load": "14,655 MW",
+      "load": "16,364 MW",
       "peak": "Live Feed",
       "lmp": "Live ISO-NE",
       "status": "Normal",
       "watch": false,
       "actual": [
-        14928,
-        14803,
-        14756,
-        14719,
-        14655,
+        15934,
+        16050,
+        16191,
+        16256,
+        16364,
         null,
         null
       ],
       "forecast": [
-        15077,
-        14951,
-        14903,
-        14866,
-        14801,
-        15005,
-        15255
+        16093,
+        16210,
+        16352,
+        16418,
+        16527,
+        16714,
+        16964
       ]
     },
     {
